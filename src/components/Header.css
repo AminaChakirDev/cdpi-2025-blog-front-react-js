@@ -1,0 +1,49 @@
+.header {
+  position: sticky;
+  top: 0;
+  padding-top: 0.5rem;
+  z-index: 20;
+}
+
+.header__nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0.9rem 1.4rem;
+  border-radius: 14px;
+
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(var(--glass-blur));
+  box-shadow: var(--glass-shadow);
+}
+
+.header__brand {
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+}
+
+.header__links {
+  display: flex;
+  gap: 1rem;
+}
+
+.header__link {
+  text-decoration: none;
+  color: var(--text-light);
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  transition: 0.2s;
+}
+
+.header__link:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.header__link.active {
+  background: rgba(255, 255, 255, 0.55);
+  color: var(--text);
+  font-weight: 600;
+}

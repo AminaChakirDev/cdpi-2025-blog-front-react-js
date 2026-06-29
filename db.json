@@ -1,0 +1,11 @@
+{
+  "articles": [
+    {
+      "id": "a416",
+      "title": "Test cloudinary",
+      "content": "Content",
+      "image": "http://res.cloudinary.com/dpsq1taor/image/upload/v1764326259/scxrcnqqtkrgdrgzacyf.jpg",
+      "date": "2025-11-28T10:37:10.837Z"
+    }
+  ]
+}

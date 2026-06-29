@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* index.css */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-base: #f6f5f3;          /* beige-gris très doux */
+  --glass-bg: rgba(255, 255, 255, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.9);
+  --glass-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  --glass-blur: 12px;
+
+  --text: #2d2d2d;
+  --text-light: #555;
+  --accent: #d4b896;           /* beige doré léger */
+}
+
+body {
+  background: var(--bg-base);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-layout {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
