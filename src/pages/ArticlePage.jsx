@@ -16,7 +16,7 @@ export default function ArticlePage() {
     setIsLoading(true);
     setError("");
 
-    fetch(`http://localhost:3000/articles/${id}`)
+    fetch(`${import.meta.env.VITE_API_URL}/articles/${id}`)
       .then((response) => {
         if (!response.ok) {
           throw new Error("Impossible de récupérer cet article.");
@@ -35,7 +35,7 @@ export default function ArticlePage() {
   }, [id]);
 
   function deleteArticle() {
-    fetch(`http://localhost:3000/articles/${id}`, {
+    fetch(`${import.meta.env.VITE_API_URL}/articles/${id}`, {
       method: "DELETE",
     })
       .then((res) => {

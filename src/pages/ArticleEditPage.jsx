@@ -8,7 +8,7 @@ export default function ArticleEditPage() {
   const [error, setError] = useState(null);
 
   useEffect(() => {
-    fetch(`http://localhost:3000/articles/${id}`)
+    fetch(`${import.meta.env.VITE_API_URL}/articles/${id}`)
       .then((res) => res.json())
       .then((data) => setArticle(data));
   }, [id]);
@@ -16,7 +16,7 @@ export default function ArticleEditPage() {
   function handleSubmit(event) {
     event.preventDefault();
 
-    fetch(`http://localhost:3000/articles/${article.id}`, {
+    fetch(`${import.meta.env.VITE_API_URL}/articles/${article.id}`, {
       method: "PUT",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(article),

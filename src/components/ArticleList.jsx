@@ -25,7 +25,7 @@ export default function ArticleList() {
   }
 
   useEffect(() => {
-    apiFetch( import.meta.env.VITE_API_URL + "/articles")
+    apiFetch(import.meta.env.VITE_API_URL + "/articles")
       .then((response) => {
         if (!response.ok) {
           return response.json().then((data) => {
