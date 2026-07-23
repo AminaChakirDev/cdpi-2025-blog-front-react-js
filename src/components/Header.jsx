@@ -13,7 +13,7 @@ export default function Header() {
         <div className="header__brand">MyBlog</div>
         <div className="header__links">
           <NavLink to="/" className="header__link">
-            Accueil
+            Accueil de mon app
           </NavLink>
           <NavLink to="/articles" className="header__link">
             Articles

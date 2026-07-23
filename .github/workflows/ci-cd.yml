@@ -29,3 +29,17 @@ jobs:
 
       - name: 🧪 Lancer les tests
         run: npm test
+  deploy:
+    name: Deploy
+    needs: test
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - name: 🚀 Déployer sur le VPS
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          script: |
+            cd ~/cdpi-2025-blog-front-react-js && git pull && docker compose up -d --build
